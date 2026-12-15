@@ -10,10 +10,9 @@
 
 ## 🧠 About Me
 
-- 🔭 I'm currently working with **MERN Stack**
-- 🌱 Exploring **Next.js, Typescript, Supabase**
+- 🔭 Learning OS, DBMS, OOP, CN
+- 🌱 Exploring **System Design, SQL, Neural Network, Transformer Archietecture**
 - 🌐 Check out my [Portfolio](https://sajal-pakira-portfolio-25.vercel.app/)
-- 💬 Ask me about **React, Node, MongoDB, Express**
 
 ---
 
